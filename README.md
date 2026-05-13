@@ -2,7 +2,7 @@
 
 ![CTF Champion](https://img.shields.io/badge/CYBER.MIL_CTF-1st_Place_National-gold)
 ![University](https://img.shields.io/badge/WUT-Cybersecurity_Engineering-blue)
-![GPA](https://img.shields.io/badge/GPA-4.50-brightgreen)
+![GPA](https://img.shields.io/badge/GPA-4.22-brightgreen)
 
 ### 🚀 About Me
 I am a 4th-term Cybersecurity student at **Warsaw University of Technology** with a passion for low-level security, cryptography and network security.
