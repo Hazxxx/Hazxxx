@@ -1,11 +1,11 @@
-# 🛡️ Michał | Cybersecurity Geek
+# 🛡️ Michał
 
 ![CTF Champion](https://img.shields.io/badge/CYBER.MIL_CTF-1st_Place_National-gold)
 ![University](https://img.shields.io/badge/WUT-Cybersecurity_Engineering-blue)
 ![GPA](https://img.shields.io/badge/GPA-4.22-brightgreen)
 
 ### 🚀 About Me
-I am a 4th-term Cybersecurity student at **Warsaw University of Technology** with a passion for low-level security, cryptography and network security.
+I am a 5th-term Cybersecurity student at **Warsaw University of Technology** with a passion for low-level security, cryptography and network security.
 
 - 🏆 **Top Achievement**: 1st Place in the National **CYBER.MIL CTF 2026** (organized by the Polish Ministry of National Defense).
 
